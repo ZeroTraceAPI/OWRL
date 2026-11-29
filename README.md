@@ -57,7 +57,7 @@ OWRL is maintained by ZeroTraceAPI. This repository is the official publication 
 
 Official editions have distinct identifiers and preserved license texts. Release records identify the applicable edition and publication date. A matching username, mirror or fork does not establish official status or stewardship authority. Stewardship does not confer rights in adopting projects.
 
-Section 14.3 addresses reproduction and modification of the license document itself. Other repository materials are subject to their own applicable permissions.
+Section 14.3 of the applicable OWRL version governs reproduction, distribution, and modification of the license document itself. Supporting documentation and other repository materials are subject to their own applicable permissions; no additional license for those materials is granted unless expressly stated. Inclusion in this repository does not by itself designate material as Covered Material under OWRL.
 
 ## Availability, Contact, and Contributing
 

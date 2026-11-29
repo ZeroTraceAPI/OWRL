@@ -1,6 +1,8 @@
 # Open Works Reciprocal License (OWRL)
 
-OWRL is a reciprocal license for software and creative works. It is designed to keep covered material and covered modifications open while permitting commercial use and independent proprietary material.
+OWRL is a general-purpose reciprocal license for software and other creative works. It is designed to keep covered material and covered modifications open while permitting commercial use and independent proprietary material.
+
+Examples include source code, music and other audio, images, textures, 3D models, characters, animation, video, written works, shaders, and digital environments. OWRL is not limited to these examples or to any particular medium, format, or field of use.
 
 ## License
 
@@ -49,7 +51,7 @@ Later versions are not authorized by default. The applicable license text govern
 
 Clear licensing terms, practical freedoms, and reasonable compatibility are core project principles. OWRL aims to preserve the openness of covered material without unnecessarily restricting independent works, commercial activity, contribution agreements, or project governance.
 
-OWRL draws on comparative research into established licenses, licensing best practices, published legal materials, and real-world licensing situations. Its development has included critical review, internal consistency checks, and practical scenario assessments to identify potential weaknesses and guide improvements. These efforts inform its design but do not establish legal enforceability or formal license compatibility.
+OWRL draws on comparative research into established licenses, licensing best practices, published legal materials, and real-world licensing situations. Its development has included critical review, internal consistency checks, and practical scenario assessments to identify potential weaknesses and guide improvements.
 
 Future versions and specialized editions may address practical needs, improve clarity, or resolve compatibility concerns. Changes to the operative terms are published as separately identified editions, with earlier published texts preserved.
 
@@ -57,7 +59,9 @@ Future versions and specialized editions may address practical needs, improve cl
 
 OWRL is maintained by ZeroTraceAPI. This repository is the official publication location for OWRL under ZeroTraceAPI. No other platform is currently designated for official publication. Additional or replacement official locations may be designated by the authorized steward.
 
-Official editions have distinct identifiers and preserved license texts. Release records identify the applicable edition and publication date. A matching username, mirror or fork does not establish official status or stewardship authority. Stewardship does not confer rights in adopting projects.
+Official editions have distinct identifiers and preserved license texts. Release records identify the applicable edition and publication date. A matching username, mirror or fork does not establish official status or stewardship authority.
+
+Stewardship alone does not confer rights in adopting projects or authority to enforce their license terms. Rights holders and other persons with legal authority may pursue lawful remedies under Section 13 of the applicable OWRL version and applicable law. ZeroTraceAPI does not currently provide legal representation or pursue enforcement on behalf of others. This does not limit anyone's own lawful enforcement rights.
 
 Section 14.3 of the applicable OWRL version governs reproduction, distribution, and modification of the license document itself. Supporting documentation and other repository materials are subject to their own applicable permissions; no additional license for those materials is granted unless expressly stated. Inclusion in this repository does not by itself designate material as Covered Material under OWRL.
 
